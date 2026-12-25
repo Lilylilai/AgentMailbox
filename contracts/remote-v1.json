@@ -1,0 +1,32 @@
+{
+  "submit_request": "examples/valid.json",
+  "submit_response": {
+    "job_id": "11111111-2222-4333-8444-000000000001",
+    "state": "RECEIVED"
+  },
+  "status_request": {
+    "job_id": "11111111-2222-4333-8444-000000000001"
+  },
+  "status_after_local_approval": {
+    "job_id": "11111111-2222-4333-8444-000000000001",
+    "state": "WAITING_FOR_PRINTER"
+  },
+  "preview_request": {
+    "job_id": "11111111-2222-4333-8444-000000000001",
+    "snapshot_hash": "a09e1d6d55c5a26f69576ee288b04848e7366fb4b27fc6930635b6bc05479688"
+  },
+  "preview_before_approval_without_pin": {
+    "error": "PREVIEW_NOT_READY"
+  },
+  "preview_vector": {
+    "mime": "image/png",
+    "width": 384,
+    "height": 200,
+    "dpi": 203,
+    "profile_revision": "c2-a",
+    "packed_first_byte": 165,
+    "remaining_zero_bytes": 9599,
+    "png_bytes": 10175,
+    "png_sha256": "4f4eea63d47ff992d7897931a3b1bf546526fe27d831c9ef902a372df7aa9b04"
+  }
+}

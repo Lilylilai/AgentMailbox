@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "paper_width_dots": 384,
+  "default_border": "none",
+  "base_insets": {
+    "left": 24,
+    "right": 24,
+    "top": 24,
+    "bottom": 24
+  },
+  "units": "dots",
+  "paper_preview": "thermal",
+  "print_master": "thermal",
+  "color_usage": "selector_thumbnail_only",
+  "borders": [
+    {
+      "border_id": "mailbox_border_vintage_full_v1",
+      "version": "1.0.0",
+      "selection": "A",
+      "source_version": "v0.3",
+      "title_zh": "酒红藏书票",
+      "category": "vintage",
+      "layout_type": "full_modular",
+      "variant": "full_modular",
+      "component_files": {
+        "top": "thermal/A/top.svg",
+        "bottom": "thermal/A/bottom.svg",
+        "left": "thermal/A/left-rail.svg",
+        "right": "thermal/A/right-rail.svg"
+      },
+      "components": {
+        "top": {
+          "asset_id": "mailbox_border_vintage_full_v1_top",
+          "width_dots": 384,
+          "height_dots": 96,
+          "anchor": "top",
+          "thermal_svg": "thermal/A/top.svg",
+          "thermal_png": "thermal/A/top.png",
+          "selector_svg": "color/A/top.svg"
+        },
+        "bottom": {
+          "asset_id": "mailbox_border_vintage_full_v1_bottom",
+          "width_dots": 384,
+          "height_dots": 96,
+          "anchor": "bottom",
+          "thermal_svg": "thermal/A/bottom.svg",
+          "thermal_png": "thermal/A/bottom.png",
+          "selector_svg": "color/A/bottom.svg"
+        },
+        "left": {
+          "asset_id": "mailbox_border_vintage_full_v1_left",
+          "width_dots": 24,
+          "height_dots": 8,
+          "anchor": "left",
+          "thermal_svg": "thermal/A/left-rail.svg",
+          "thermal_png": "thermal/A/left-rail.png",
+          "selector_svg": "color/A/left-rail.svg",
+          "rail_slices": {
+            "leading_dots": 0,
+            "repeat_dots": 8,
+            "trailing_dots": 0
+          }
+        },
+        "right": {
+          "asset_id": "mailbox_border_vintage_full_v1_right",
+          "width_dots": 24,
+          "height_dots": 8,
+          "anchor": "right",
+          "thermal_svg": "thermal/A/right-rail.svg",
+          "thermal_png": "thermal/A/right-rail.png",
+          "selector_svg": "color/A/right-rail.svg",
+          "rail_slices": {
+            "leading_dots": 0,
+            "repeat_dots": 8,
+            "trailing_dots": 0
+          }
+        }
+      },
+      "content_insets": {
+        "left": 16,
+        "right": 16,
+        "top": 0,
+        "bottom": 0
+      },
+      "top_height_dots": 24,
+      "bottom_height_dots": 24,
+      "paper_insets": {
+        "left": 40,
+        "right": 40,
+        "top": 48,
+        "bottom": 48
+      },
+      "content_width_dots": 304,
+      "fixed_height_dots": 96,
+      "extra_height_dots": 48,
+      "rail_repeat_length": 8,
+      "minimum_canvas_height_dots": 192,
+      "recommended_templates": [
+        "letter",
+        "journal"
+      ],
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "border_id": "mailbox_border_vintage_corners_v1",
+      "version": "1.0.0",
+      "selection": "B",
+      "source_version": "v0.2",
+      "title_zh": "海棠南窗",
+      "category": "vintage",
+      "layout_type": "corners",
+      "variant": "corners",
+      "component_files": {
+        "top_left": "thermal/B/top-left.svg",
+        "top_right": "thermal/B/top-right.svg",
+        "bottom_left": "thermal/B/bottom-left.svg",
+        "bottom_right": "thermal/B/bottom-right.svg"
+      },
+      "components": {
+        "top_left": {
+          "asset_id": "mailbox_border_vintage_corners_v1_top_left",
+          "width_dots": 136,
+          "height_dots": 96,
+          "anchor": "top_left",
+          "thermal_svg": "thermal/B/top-left.svg",
+          "thermal_png": "thermal/B/top-left.png",
+          "selector_svg": "color/B/top-left.svg"
+        },
+        "top_right": {
+          "asset_id": "mailbox_border_vintage_corners_v1_top_right",
+          "width_dots": 136,
+          "height_dots": 96,
+          "anchor": "top_right",
+          "thermal_svg": "thermal/B/top-right.svg",
+          "thermal_png": "thermal/B/top-right.png",
+          "selector_svg": "color/B/top-right.svg"
+        },
+        "bottom_left": {
+          "asset_id": "mailbox_border_vintage_corners_v1_bottom_left",
+          "width_dots": 136,
+          "height_dots": 96,
+          "anchor": "bottom_left",
+          "thermal_svg": "thermal/B/bottom-left.svg",
+          "thermal_png": "thermal/B/bottom-left.png",
+          "selector_svg": "color/B/bottom-left.svg"
+        },
+        "bottom_right": {
+          "asset_id": "mailbox_border_vintage_corners_v1_bottom_right",
+          "width_dots": 136,
+          "height_dots": 96,
+          "anchor": "bottom_right",
+          "thermal_svg": "thermal/B/bottom-right.svg",
+          "thermal_png": "thermal/B/bottom-right.png",
+          "selector_svg": "color/B/bottom-right.svg"
+        }
+      },
+      "content_insets": {
+        "left": 10,
+        "right": 10,
+        "top": 0,
+        "bottom": 0
+      },
+      "top_height_dots": 24,
+      "bottom_height_dots": 24,
+      "paper_insets": {
+        "left": 34,
+        "right": 34,
+        "top": 48,
+        "bottom": 48
+      },
+      "content_width_dots": 316,
+      "fixed_height_dots": 96,
+      "extra_height_dots": 48,
+      "rail_repeat_length": 0,
+      "minimum_canvas_height_dots": 192,
+      "recommended_templates": [
+        "letter",
+        "poem"
+      ],
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "border_id": "mailbox_border_fresh_full_v1",
+      "version": "1.0.0",
+      "selection": "C",
+      "source_version": "v0.2",
+      "title_zh": "青梅初信",
+      "category": "fresh",
+      "layout_type": "full_modular",
+      "variant": "full_modular",
+      "component_files": {
+        "top": "thermal/C/top.svg",
+        "bottom": "thermal/C/bottom.svg",
+        "left": "thermal/C/left-rail.svg",
+        "right": "thermal/C/right-rail.svg"
+      },
+      "components": {
+        "top": {
+          "asset_id": "mailbox_border_fresh_full_v1_top",
+          "width_dots": 384,
+          "height_dots": 80,
+          "anchor": "top",
+          "thermal_svg": "thermal/C/top.svg",
+          "thermal_png": "thermal/C/top.png",
+          "selector_svg": "color/C/top.svg"
+        },
+        "bottom": {
+          "asset_id": "mailbox_border_fresh_full_v1_bottom",
+          "width_dots": 384,
+          "height_dots": 80,
+          "anchor": "bottom",
+          "thermal_svg": "thermal/C/bottom.svg",
+          "thermal_png": "thermal/C/bottom.png",
+          "selector_svg": "color/C/bottom.svg"
+        },
+        "left": {
+          "asset_id": "mailbox_border_fresh_full_v1_left",
+          "width_dots": 38,
+          "height_dots": 80,
+          "anchor": "left",
+          "thermal_svg": "thermal/C/left-rail.svg",
+          "thermal_png": "thermal/C/left-rail.png",
+          "selector_svg": "color/C/left-rail.svg",
+          "rail_slices": {
+            "leading_dots": 72,
+            "repeat_dots": 8,
+            "trailing_dots": 0
+          }
+        },
+        "right": {
+          "asset_id": "mailbox_border_fresh_full_v1_right",
+          "width_dots": 38,
+          "height_dots": 80,
+          "anchor": "right",
+          "thermal_svg": "thermal/C/right-rail.svg",
+          "thermal_png": "thermal/C/right-rail.png",
+          "selector_svg": "color/C/right-rail.svg",
+          "rail_slices": {
+            "leading_dots": 0,
+            "repeat_dots": 8,
+            "trailing_dots": 72
+          }
+        }
+      },
+      "content_insets": {
+        "left": 14,
+        "right": 14,
+        "top": 0,
+        "bottom": 0
+      },
+      "top_height_dots": 16,
+      "bottom_height_dots": 16,
+      "paper_insets": {
+        "left": 38,
+        "right": 38,
+        "top": 40,
+        "bottom": 40
+      },
+      "content_width_dots": 308,
+      "fixed_height_dots": 80,
+      "extra_height_dots": 32,
+      "rail_repeat_length": 8,
+      "minimum_canvas_height_dots": 232,
+      "recommended_templates": [
+        "note",
+        "letter"
+      ],
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "border_id": "mailbox_border_fresh_corners_v1",
+      "version": "1.0.0",
+      "selection": "D",
+      "source_version": "v0.2",
+      "title_zh": "野花来访",
+      "category": "fresh",
+      "layout_type": "corners",
+      "variant": "corners",
+      "component_files": {
+        "top_left": "thermal/D/top-left.svg",
+        "top_right": "thermal/D/top-right.svg",
+        "bottom_left": "thermal/D/bottom-left.svg",
+        "bottom_right": "thermal/D/bottom-right.svg"
+      },
+      "components": {
+        "top_left": {
+          "asset_id": "mailbox_border_fresh_corners_v1_top_left",
+          "width_dots": 104,
+          "height_dots": 88,
+          "anchor": "top_left",
+          "thermal_svg": "thermal/D/top-left.svg",
+          "thermal_png": "thermal/D/top-left.png",
+          "selector_svg": "color/D/top-left.svg"
+        },
+        "top_right": {
+          "asset_id": "mailbox_border_fresh_corners_v1_top_right",
+          "width_dots": 104,
+          "height_dots": 88,
+          "anchor": "top_right",
+          "thermal_svg": "thermal/D/top-right.svg",
+          "thermal_png": "thermal/D/top-right.png",
+          "selector_svg": "color/D/top-right.svg"
+        },
+        "bottom_left": {
+          "asset_id": "mailbox_border_fresh_corners_v1_bottom_left",
+          "width_dots": 104,
+          "height_dots": 88,
+          "anchor": "bottom_left",
+          "thermal_svg": "thermal/D/bottom-left.svg",
+          "thermal_png": "thermal/D/bottom-left.png",
+          "selector_svg": "color/D/bottom-left.svg"
+        },
+        "bottom_right": {
+          "asset_id": "mailbox_border_fresh_corners_v1_bottom_right",
+          "width_dots": 104,
+          "height_dots": 88,
+          "anchor": "bottom_right",
+          "thermal_svg": "thermal/D/bottom-right.svg",
+          "thermal_png": "thermal/D/bottom-right.png",
+          "selector_svg": "color/D/bottom-right.svg"
+        }
+      },
+      "content_insets": {
+        "left": 16,
+        "right": 16,
+        "top": 0,
+        "bottom": 0
+      },
+      "top_height_dots": 16,
+      "bottom_height_dots": 16,
+      "paper_insets": {
+        "left": 40,
+        "right": 40,
+        "top": 40,
+        "bottom": 40
+      },
+      "content_width_dots": 304,
+      "fixed_height_dots": 80,
+      "extra_height_dots": 32,
+      "rail_repeat_length": 0,
+      "minimum_canvas_height_dots": 176,
+      "recommended_templates": [
+        "note",
+        "poem"
+      ],
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "border_id": "mailbox_border_flourish_top_bottom_v1",
+      "version": "1.0.0",
+      "selection": "E",
+      "source_version": "v0.3",
+      "title_zh": "墨迹未干",
+      "category": "flourish",
+      "layout_type": "top_bottom",
+      "variant": "top_bottom",
+      "component_files": {
+        "top": "thermal/E/top.svg",
+        "bottom": "thermal/E/bottom.svg"
+      },
+      "components": {
+        "top": {
+          "asset_id": "mailbox_border_flourish_top_bottom_v1_top",
+          "width_dots": 384,
+          "height_dots": 48,
+          "anchor": "top",
+          "thermal_svg": "thermal/E/top.svg",
+          "thermal_png": "thermal/E/top.png",
+          "selector_svg": "color/E/top.svg"
+        },
+        "bottom": {
+          "asset_id": "mailbox_border_flourish_top_bottom_v1_bottom",
+          "width_dots": 384,
+          "height_dots": 40,
+          "anchor": "bottom",
+          "thermal_svg": "thermal/E/bottom.svg",
+          "thermal_png": "thermal/E/bottom.png",
+          "selector_svg": "color/E/bottom.svg"
+        }
+      },
+      "content_insets": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "top_height_dots": 24,
+      "bottom_height_dots": 16,
+      "paper_insets": {
+        "left": 24,
+        "right": 24,
+        "top": 48,
+        "bottom": 40
+      },
+      "content_width_dots": 336,
+      "fixed_height_dots": 88,
+      "extra_height_dots": 40,
+      "rail_repeat_length": 0,
+      "minimum_canvas_height_dots": 88,
+      "recommended_templates": [
+        "letter",
+        "poem"
+      ],
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "border_id": "mailbox_border_ribbon_top_bottom_v1",
+      "version": "1.0.0",
+      "selection": "F",
+      "source_version": "v0.3",
+      "title_zh": "系在心上",
+      "category": "ribbon",
+      "layout_type": "top_bottom",
+      "variant": "top_bottom",
+      "component_files": {
+        "top": "thermal/F/top.svg",
+        "bottom": "thermal/F/bottom.svg"
+      },
+      "components": {
+        "top": {
+          "asset_id": "mailbox_border_ribbon_top_bottom_v1_top",
+          "width_dots": 384,
+          "height_dots": 56,
+          "anchor": "top",
+          "thermal_svg": "thermal/F/top.svg",
+          "thermal_png": "thermal/F/top.png",
+          "selector_svg": "color/F/top.svg"
+        },
+        "bottom": {
+          "asset_id": "mailbox_border_ribbon_top_bottom_v1_bottom",
+          "width_dots": 384,
+          "height_dots": 40,
+          "anchor": "bottom",
+          "thermal_svg": "thermal/F/bottom.svg",
+          "thermal_png": "thermal/F/bottom.png",
+          "selector_svg": "color/F/bottom.svg"
+        }
+      },
+      "content_insets": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "top_height_dots": 32,
+      "bottom_height_dots": 16,
+      "paper_insets": {
+        "left": 24,
+        "right": 24,
+        "top": 56,
+        "bottom": 40
+      },
+      "content_width_dots": 336,
+      "fixed_height_dots": 96,
+      "extra_height_dots": 48,
+      "rail_repeat_length": 0,
+      "minimum_canvas_height_dots": 96,
+      "recommended_templates": [
+        "letter",
+        "note"
+      ],
+      "license": "CC-BY-NC-4.0"
+    }
+  ]
+}

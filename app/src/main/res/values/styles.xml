@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mailbox_cream">#FFFAF3</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#7B5CFA</item>
+        <item name="android:navigationBarColor">#FFF8FC</item>
+        <item name="android:statusBarColor">#FFF8FC</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

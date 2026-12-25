@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "job_id": "11111111-2222-4333-8444-000000000001",
+  "created_at": "2026-12-21T09:00:00Z",
+  "expires_at": "2026-12-22T09:00:00Z",
+  "template_id": "note",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Café\n练习 📚"
+    }
+  ],
+  "border": "none",
+  "agent_id": "demo",
+  "sender_hint": "Demo",
+  "content_hash": "90df6edf9e1017c8ea19ba7635819691c37ea05bce4b6134957813ebd4475f69"
+}

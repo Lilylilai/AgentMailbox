@@ -1,0 +1,545 @@
+{
+  "format": "mailbox.stickers.thermal.v1",
+  "license": "CC-BY-NC-4.0",
+  "pack_version": "1.0.1",
+  "widths_dots": [
+    96,
+    144,
+    192
+  ],
+  "small_decoration_width_dots": 96,
+  "roles": {
+    "cat": "星眸年糕",
+    "dog": "卷卷毛球"
+  },
+  "assets": [
+    {
+      "asset_id": "mbx_a80f7bffbdda441093afbaae94fd6246",
+      "resource_version": "1.0.0",
+      "state": "cute",
+      "name": "卖萌",
+      "subject": "cat",
+      "recommended_width_dots": 144,
+      "master": "masters/cute.svg",
+      "master_sha256": "a292c330d32c5dfbf76e0f6202068446a9fb28d3d01bb2a623a7d33fc5292022",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/cute.png",
+          "png_sha256": "c8b44c14858d40b1dcbff241100c644ed5574e58908219856d6265ff73503f89",
+          "content_hash": "bbc3f6d64f74823b56ff839b398783ce4c815ae259f2986a11a3d627e038d96e"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/cute.png",
+          "png_sha256": "0fae7946781f9a1fc3a7039463ec4e9d97efc2e2dbf05a1aa8590989c3c8f50f",
+          "content_hash": "ab8e57cb834736de35071263073f8a30871eba368afb8da4a2bdda80a6126ba6"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/cute.png",
+          "png_sha256": "3d0b3e993e094d24b07a6fd2fca7c4bcd65b2fdcd25e77808f1a79299b2c444d",
+          "content_hash": "c97ac619b700059d96a8daa2138440052ea9200fa9b85427bbd382f9757d4450"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_3e99bac2e2e54e6cb15a66f5d40632b4",
+      "resource_version": "1.0.0",
+      "state": "cry",
+      "name": "哭哭",
+      "subject": "dog",
+      "recommended_width_dots": 144,
+      "master": "masters/cry.svg",
+      "master_sha256": "f091223910003f73b58a969c27298f4f1d6db97e33631ec625ff4a61f6e4f759",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/cry.png",
+          "png_sha256": "8752f6ffcd3531f8dad72b75438b88f422f4c79c2ecdc77ff99513a01d05a43c",
+          "content_hash": "78cb65505c7a96e663a23b8fe9c402ed040965938d43304330406822c8fb32ef"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/cry.png",
+          "png_sha256": "c4035910584b5b66728e3f0b8d7a3ed4a43feb3e40296bdf3421b255066ee3f8",
+          "content_hash": "b32802ca5519c960d1791c64116dfe233aea969c9312a3159efc3c0c169e286f"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/cry.png",
+          "png_sha256": "2b87c3dcd7739764a705d911c8a4c9fee88a9fcd438d212723b34bf8b7df7868",
+          "content_hash": "b01391ad3e78c72dded3b7beaa4500ab1b7bca046d299882c935a5cf260cc63c"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_331f3c009cf54d928c9824714c92dee0",
+      "resource_version": "1.0.0",
+      "state": "kiss",
+      "name": "亲亲",
+      "subject": "pair",
+      "recommended_width_dots": 192,
+      "master": "masters/kiss.svg",
+      "master_sha256": "c7c52d6ab3a2517fea9c3bfcaab3363a1e44808aa19395e408613779e0e7c902",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/kiss.png",
+          "png_sha256": "d2897bf4f457e9dbbf0673832ced04f4f4ae6998254633e3fafa561d85229b28",
+          "content_hash": "c718bb52675b764a2706110a3a4feb60a59d483099bf8e8e12fdf2b11ce32fc8"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/kiss.png",
+          "png_sha256": "35d1a76945050e233a853a8d41d8e96b13ece50d3972d4a66dea45b352efff72",
+          "content_hash": "e6357ee5afccfe0f6295adb22128c4c3a41d8eadd90463b5d7b0bdebf65d999b"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/kiss.png",
+          "png_sha256": "bccc3b92827c1b028deda468516916f1a95eaec316092abcac1f70492b2f36e5",
+          "content_hash": "31ff41aa6473475d4105f86a380b6b680da46c61c6132e7ab8c8a7ea7a448cc8"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_6ca5dc8be2be4d40a973faf93a4926ac",
+      "resource_version": "1.0.0",
+      "state": "hug",
+      "name": "抱抱",
+      "subject": "pair",
+      "recommended_width_dots": 192,
+      "master": "masters/hug.svg",
+      "master_sha256": "2671572ace7945f208393a5f60a3833e04d030ca6f187b89dae387618caa9f8f",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/hug.png",
+          "png_sha256": "e6bb94e79e22ba994f71463bb52a75ddafe4a5e9c1a67d5b53c03c7e5de50cb8",
+          "content_hash": "cff636c35083c8e0acd07f39f7c26b0a1e6a52d563f6e44cb57bd74ef593f03c"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/hug.png",
+          "png_sha256": "171ed5a71d9cb52c58dfe6eb0685679f10d43f84303325c590c85e77c7e3f431",
+          "content_hash": "c2777916a46fb2e94bc55ba75f49517396068acb08ad629abb679196116b2fe1"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/hug.png",
+          "png_sha256": "e64def78d8998fe02c68776d35f2cf41d60ad7b70fcfa6b9cafdc4539718b51e",
+          "content_hash": "5fd9e2410e606041ea126e57e67f1f4365279984236dbb6efe64571f780eacc8"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_cde40c98cf3f48f2813ba6a3da018482",
+      "resource_version": "1.0.0",
+      "state": "praise",
+      "name": "求夸夸",
+      "subject": "dog",
+      "recommended_width_dots": 144,
+      "master": "masters/praise.svg",
+      "master_sha256": "50199fc400fb57bbe6fd747b64be498d103d909397da8d24df6c52c48f54666b",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/praise.png",
+          "png_sha256": "0f97c36863326a59f50eec59c40a0edc13aa08311d469e7a87daad41abd9c39e",
+          "content_hash": "8b69674c2cce28bbc14c84aad20f9984b6fcef503f88275be23361c02980b69d"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/praise.png",
+          "png_sha256": "465a510ea4d4c951e1f523f4a4ade150bf1b34f74947e55ecec26ef7ce088092",
+          "content_hash": "6c7ddb2120f106c048bb50d1df85197e7cb93cf5253ef78610dc9b7597bcff30"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/praise.png",
+          "png_sha256": "3d57a61deb3e8f3ab8f75c23832940b34b5f7cb996736adcaba58bd7328f5675",
+          "content_hash": "fffc2a6ca5224d07deb039021b2726971690360de5591c3e14319ce6b59a265e"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_33e4ad8b0c0f499f9d12835d96004f98",
+      "resource_version": "1.0.0",
+      "state": "please",
+      "name": "拜托拜托",
+      "subject": "cat",
+      "recommended_width_dots": 144,
+      "master": "masters/please.svg",
+      "master_sha256": "779c3ed19b70b7f30cd48d47f560b8f298dcb4790abb9bc863aaa6d942d96c9e",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/please.png",
+          "png_sha256": "16d72f02992812f767451faf491f871f554fc0b1e75f99fe59b4cf17fd707c27",
+          "content_hash": "4e53dc3b19aa00f71cd5cab6d4a1cc26421347983997ae15c27c92f3a978809a"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/please.png",
+          "png_sha256": "dc1f71f7884609d5399adf71e9d34cfd03a1f185bd98f0fab40960e414ad0630",
+          "content_hash": "80e22329d21f5bed602bf447e516bee21e0f952f00cf93e7c45da3e9f76a0664"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/please.png",
+          "png_sha256": "284f91d56b5be6b417a75aaeac77cd7c65378042b138ac00b76d32dbd9b2d4c2",
+          "content_hash": "7e0b14baf9dbaa159c7a88239ba3da13cd9b08ed5ae3063bce348bde791cf446"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_a433710aca2a483da0054ae7fb1d59fa",
+      "resource_version": "1.0.1",
+      "state": "shy",
+      "name": "害羞",
+      "subject": "cat",
+      "recommended_width_dots": 144,
+      "master": "masters/shy.svg",
+      "master_sha256": "6d1f3dbe07c0947c826f62735750c908b854b518ff3dd739e50d37d66dad05bf",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/shy.png",
+          "png_sha256": "868d128c7274a13d442b870c7955790a4ddff70dcb65c51e91e3af0740e6c902",
+          "content_hash": "b6b6d60203a48145620cc3afe4467b770b89f81c3c1a5fa607b6003be86eec15"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/shy.png",
+          "png_sha256": "4b09f22d000559df971e31539cea4ae05cb1299c9bf7949ff5f5076f7b579e96",
+          "content_hash": "a35e1768430957a5028f1129d5f0f9c48902c5846497274f2e450b9fa5af558a"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/shy.png",
+          "png_sha256": "f7a2db984cecf32df653757f6431d28e678b1319bdd1342ccc848f42a90e431b",
+          "content_hash": "b5a66d4e05bbfab28d850b8e135399dd275cccb372f70e3d604c28dc705d2dd3"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_332947e9b88e4af5aaef142a611d011a",
+      "resource_version": "1.0.1",
+      "state": "wronged",
+      "name": "委屈",
+      "subject": "dog",
+      "recommended_width_dots": 144,
+      "master": "masters/wronged.svg",
+      "master_sha256": "f3e6d6a49cf53335889e71f1587fde3105d171acf18ff5a11546452dd2bcd5ac",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/wronged.png",
+          "png_sha256": "53982e12e7aa24c34b473812816a53be6bea2c93e5f1f4e03f65333ae75f52a9",
+          "content_hash": "961815bab54315ec0789d6ba2680cb41ce0de2846b125405c696d3b95af51fe5"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/wronged.png",
+          "png_sha256": "d15c72235cdafdd9475e45d9de77efd6efb1772d7945794e6eb36e722a02c1c1",
+          "content_hash": "e21ffbfbf893f0e2448aa3b4acf0ff2d524851febd0b9be692d0bb3e6ace38f8"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/wronged.png",
+          "png_sha256": "2774a9623a4abdd46b6f10c99dd61ac8ab7b5bf9b655f792adc08ab9fcc50c20",
+          "content_hash": "72f95565476857ca090e6642716de7a987199958563ff09d068ca1c282a0e48f"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_6a65d50b1c544221a9e39d64351b4d83",
+      "resource_version": "1.0.0",
+      "state": "happy",
+      "name": "开心",
+      "subject": "dog",
+      "recommended_width_dots": 144,
+      "master": "masters/happy.svg",
+      "master_sha256": "edb316299b4357f42fe3fe12a32910bd59c70e45d3e5ee37c2de9158c45ec9d3",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/happy.png",
+          "png_sha256": "14b9485bf3ead323e62162d3467932e77820fe3ccdb42384bfc50bd0b07a3175",
+          "content_hash": "6fd795a942e6400ecc1bb886f26bff63e63b52a13762c65a516c37928765779f"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/happy.png",
+          "png_sha256": "991300e133e025a7d94d19aecb124ca36db002ba04a2d0140abd3d8437b312c4",
+          "content_hash": "cefec06be67ed59652f950663627e5a151b8625b44eb72181f27abfb2cedbdee"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/happy.png",
+          "png_sha256": "8c10be9e0ce5e09df0a595f4b29af015103b2d34cfae7d4c041cb79d2e4f1194",
+          "content_hash": "e76fc2a7fbf78e41c200235031534209048ee902ef8bb4f8bfbaaedd1bb92025"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_b731abc88d0d4ddab7d005eba33b0ac9",
+      "resource_version": "1.0.0",
+      "state": "hooray",
+      "name": "好耶",
+      "subject": "cat",
+      "recommended_width_dots": 144,
+      "master": "masters/hooray.svg",
+      "master_sha256": "ea32d258ef6601ed6fc3924f859571242b236808e4af231d7d2b00c34c43e808",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/hooray.png",
+          "png_sha256": "17e18335f1635e7a54174d9f14b2adc9ec0faa3abb0a54c8b7f35fcc7cb0346a",
+          "content_hash": "045afcbc2d96061b9f979ea2327df27bc53c0eba5ffe23f2ef825e474cf28f4b"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/hooray.png",
+          "png_sha256": "6a0db82c6bda4e98fa243d8ae4449d6b557963ac84717589e836aa12cc117b7b",
+          "content_hash": "0952ed3bcd2844baded46418193041d5e3fee89eef43c0821947c32ac7827213"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/hooray.png",
+          "png_sha256": "78706f1003ba9a0fab1b21bf625d1a2c290152a4e590b343bbaf413e28756a3d",
+          "content_hash": "3451a332d544642e4c59ece576057c34ff51384cb89338c954829b230ea845b8"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_ff7d5eac79a94c4ba48e7151a25f853e",
+      "resource_version": "1.0.0",
+      "state": "angry",
+      "name": "生气",
+      "subject": "cat",
+      "recommended_width_dots": 144,
+      "master": "masters/angry.svg",
+      "master_sha256": "adcee77670abf1f329543576ba23b2ba95083ec0279f556f718f1c08f99fb1b4",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/angry.png",
+          "png_sha256": "dc7a5554b9726440edd294a2bf2617c12f96fac9962b4efe48952ecfc9f0f49b",
+          "content_hash": "6c1f94af7c309dde8cd4ca25aa957a7774589efa8955ecff3bde483a9c527c87"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/angry.png",
+          "png_sha256": "459901a5e9f970556092f1eb148cef363db83ae2c3111f8d68ccb41a2f571644",
+          "content_hash": "5a3772d9cbc003218f93cc284691ec8120656805faf017c1c3ba83b99cc0a723"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/angry.png",
+          "png_sha256": "46c38780904c053ce8715a0caff3a73bbf712088d6371d67dfd80014cd9f21a4",
+          "content_hash": "c620b27c40c60c821ab9baa65f661bb64b8ba53b900a160fccbaa82883c1aa5f"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_912ba57c96e54130b8dd0d54787f9c67",
+      "resource_version": "1.0.0",
+      "state": "confused",
+      "name": "疑惑",
+      "subject": "dog",
+      "recommended_width_dots": 144,
+      "master": "masters/confused.svg",
+      "master_sha256": "072449aad6dbf39852ce188097d389b01a2a5c0d80a35672df9e1b4c3744a93d",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/confused.png",
+          "png_sha256": "d7e30a9899a52719b8885da0a48874214a7bf614bdcc5d8025a16395c46ca93d",
+          "content_hash": "0a8aa5b2cc490f4c7a33ce5b3709d0df34dc2fa0534dc548eef213e58d5d907d"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/confused.png",
+          "png_sha256": "539faa0f578bffdaace7818d5f558fe0f84f2a02159c3cdb15c1b81861b57b08",
+          "content_hash": "12c68bec15e0823523c0a9d019fa7d05e2c23cef47a715058d6c74d3923b9e93"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/confused.png",
+          "png_sha256": "bdd345992bfed8a000e033bd5c412c1ff3213a236cc71bfb73b46852455b0786",
+          "content_hash": "bc62d74b81e7268524cfa5fa63ec5674722b424243acd9fee2ab2f7c46ab28a8"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_8aea2059a02143bbaf60508ad49605c4",
+      "resource_version": "1.0.1",
+      "state": "miss-you",
+      "name": "想你",
+      "subject": "cat",
+      "recommended_width_dots": 144,
+      "master": "masters/miss-you.svg",
+      "master_sha256": "1f7bdb08b6762a32598d73643dd584b20e8a30978cb89b19539745966c818ec8",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/miss-you.png",
+          "png_sha256": "cf8723990d90b32bd98aa2b86eed3ec63dc628ca56a4323a9e739fa0c5dafb0b",
+          "content_hash": "a6c3a6d09b23ca6b8b0516df3d56f7e3c15569e78bbc6fbf047eb554e4dc2e5c"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/miss-you.png",
+          "png_sha256": "0d1ca1641170dad7f1839b914261f98627593cfe01db9488271f252ac80b46c4",
+          "content_hash": "ba93206150cdc6be58dcf3466b0463e903155f5f6a4896156d8938edaeca4742"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/miss-you.png",
+          "png_sha256": "ddc7dfad0683881aa17440be3e86f3db9d142f12c4be8e1944a54733e55ee84d",
+          "content_hash": "1c05b1637b06e5f51fd9a5de22cb7b53479d35efdf2b3c1cc1a800f3545cfe80"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_c05d372e94b94569be212f2a194f6492",
+      "resource_version": "1.0.1",
+      "state": "sleepy",
+      "name": "困困",
+      "subject": "dog",
+      "recommended_width_dots": 144,
+      "master": "masters/sleepy.svg",
+      "master_sha256": "af03987cd4d05af323114ebc264a2693972e28128d04f2a1b9df6840b71cd42d",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/sleepy.png",
+          "png_sha256": "31b1bab64702f28cc91cf89a3e7ab9f64ba53a8580b20911f346f9faf15d5362",
+          "content_hash": "acd0fe3998a76c756fe4a1e3fa9c5fede89c2ead51bf1893f346ca99c01ce145"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/sleepy.png",
+          "png_sha256": "5bf1bd0df6f642add81d838f44115001150652db25d2797853032b1f40906619",
+          "content_hash": "e4fc2bed9f9faf57137337db3acf80375710d8d61827ddf0ce0cca122ee4e06b"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/sleepy.png",
+          "png_sha256": "1cae1e9102cdb8d82667abb31ff8d38ebed8329cc5ad5f39eea5fab3baa86332",
+          "content_hash": "00336272f5071d39d0d25389c532fa3eff3f925905f3815296afc9bb40f51550"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_95bed1802efb4dfba830373422a54f5e",
+      "resource_version": "1.0.1",
+      "state": "goodnight",
+      "name": "晚安",
+      "subject": "pair",
+      "recommended_width_dots": 192,
+      "master": "masters/goodnight.svg",
+      "master_sha256": "a5f66cf2e79830df26716e5c088ddb63854ed6c1abf807ef65f2f385253810c7",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/goodnight.png",
+          "png_sha256": "b8e7b2457650f605cc350ce641d9c40d17cf45691196a0c329bce31c0092f7bd",
+          "content_hash": "18775e881c6b9cba2fa09dbac72b8b646565b99104518e48537694cdace4d016"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/goodnight.png",
+          "png_sha256": "77c4f7dae112cade06e4ebb366bbe8dd8332ad5b373d39f76af89b923d61693a",
+          "content_hash": "887323cf9b4de2aa13a46213f9df9d6ce1ea9be11e0d08207ac0ec22290131d9"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/goodnight.png",
+          "png_sha256": "7ab5e37963287d3adcefd5ba604309b243fce617607c8d7b958d28bbbf1198fe",
+          "content_hash": "15d73adefea22b30931b52f984b8ca66bb386a2f76646b2e2495d4f6047aa7f2"
+        }
+      ]
+    },
+    {
+      "asset_id": "mbx_fe77900717eb4e6aa743c5b1fd931b05",
+      "resource_version": "1.0.0",
+      "state": "head-pat",
+      "name": "摸摸脑袋",
+      "subject": "pair",
+      "recommended_width_dots": 192,
+      "master": "masters/head-pat.svg",
+      "master_sha256": "5aaf7a562eac433f94a907f519a7f3f14dc196cd29fc5e5d3a2aacd0440a1249",
+      "rasters": [
+        {
+          "width_dots": 96,
+          "height_dots": 96,
+          "path": "rasters/96/head-pat.png",
+          "png_sha256": "49bb772a54777e8b66f68e414b483e6b9e47c5358acf8dc75a698959141ede2e",
+          "content_hash": "e15f9ddb8211425f27c1755e7cca9eb98759f2037275940e7196adcf673bd306"
+        },
+        {
+          "width_dots": 144,
+          "height_dots": 144,
+          "path": "rasters/144/head-pat.png",
+          "png_sha256": "d487bccc7c69377c9bd1a75607c5c20e37a727ff611113610c9841ac08214702",
+          "content_hash": "c46f1536c9487c0cb246f1d1a9f094681f6e370eb92992829b8380e415795248"
+        },
+        {
+          "width_dots": 192,
+          "height_dots": 192,
+          "path": "rasters/192/head-pat.png",
+          "png_sha256": "1f11e91adff1e6c12926dec6494fa2fe6ec701b55106fab3d03b24c3abaa09cb",
+          "content_hash": "b7939d91140f0da49e4254e1a72b5719ab8c0a5cae0af09549493bd107242643"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "profile": {
+    "method": "GET",
+    "target": "/api/v1/profile",
+    "headers": {
+      "Host": "mailbox.example.com"
+    }
+  },
+  "submit": {
+    "method": "POST",
+    "target": "/api/v1/jobs",
+    "headers": {
+      "Host": "mailbox.example.com",
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "schema_version": 1,
+      "job_id": "11111111-2222-4333-8444-000000000001",
+      "created_at": "2026-12-21T09:00:00Z",
+      "expires_at": "2026-12-22T09:00:00Z",
+      "template_id": "note",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Café\n练习 📚"
+        }
+      ],
+      "border": "none",
+      "agent_id": "demo",
+      "sender_hint": "Demo",
+      "content_hash": "90df6edf9e1017c8ea19ba7635819691c37ea05bce4b6134957813ebd4475f69"
+    }
+  },
+  "status": {
+    "method": "GET",
+    "target": "/api/v1/jobs/11111111-2222-4333-8444-000000000001",
+    "headers": {
+      "Host": "mailbox.example.com"
+    }
+  },
+  "preview": {
+    "method": "GET",
+    "target": "/api/v1/jobs/11111111-2222-4333-8444-000000000001/preview",
+    "headers": {
+      "Host": "mailbox.example.com"
+    }
+  },
+  "init": {
+    "method": "POST",
+    "target": "/mcp",
+    "headers": {
+      "Host": "mailbox.example.com",
+      "Content-Type": "application/json",
+      "Accept": "application/json, text/event-stream"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "2025-11-25",
+        "capabilities": {},
+        "clientInfo": {
+          "name": "fixture",
+          "version": "1"
+        }
+      },
+      "id": 1
+    }
+  },
+  "initialized": {
+    "method": "POST",
+    "target": "/mcp",
+    "headers": {
+      "Host": "mailbox.example.com",
+      "Content-Type": "application/json",
+      "Accept": "application/json, text/event-stream",
+      "MCP-Protocol-Version": "2025-11-25"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "method": "notifications/initialized",
+      "params": {}
+    }
+  },
+  "legacyList": {
+    "method": "POST",
+    "target": "/mcp",
+    "headers": {
+      "Host": "mailbox.example.com",
+      "Content-Type": "application/json",
+      "Accept": "application/json, text/event-stream",
+      "MCP-Protocol-Version": "2025-11-25"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "method": "tools/list",
+      "params": {},
+      "id": 2
+    }
+  },
+  "legacyCall": {
+    "method": "POST",
+    "target": "/mcp",
+    "headers": {
+      "Host": "mailbox.example.com",
+      "Content-Type": "application/json",
+      "Accept": "application/json, text/event-stream",
+      "MCP-Protocol-Version": "2025-11-25"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "method": "tools/call",
+      "params": {
+        "name": "mailbox_profile",
+        "arguments": {}
+      },
+      "id": 3
+    }
+  },
+  "discover": {
+    "method": "POST",
+    "target": "/mcp",
+    "headers": {
+      "Host": "mailbox.example.com",
+      "Content-Type": "application/json",
+      "Accept": "application/json, text/event-stream",
+      "MCP-Protocol-Version": "2026-07-28",
+      "Mcp-Method": "server/discover"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "method": "server/discover",
+      "params": {
+        "_meta": {
+          "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+          "io.modelcontextprotocol/clientInfo": {
+            "name": "fixture",
+            "version": "1"
+          },
+          "io.modelcontextprotocol/clientCapabilities": {}
+        }
+      },
+      "id": "discover-1"
+    }
+  },
+  "list": {
+    "method": "POST",
+    "target": "/mcp",
+    "headers": {
+      "Host": "mailbox.example.com",
+      "Content-Type": "application/json",
+      "Accept": "application/json, text/event-stream",
+      "MCP-Protocol-Version": "2026-07-28",
+      "Mcp-Method": "tools/list"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "method": "tools/list",
+      "params": {
+        "_meta": {
+          "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+          "io.modelcontextprotocol/clientInfo": {
+            "name": "fixture",
+            "version": "1"
+          },
+          "io.modelcontextprotocol/clientCapabilities": {}
+        }
+      },
+      "id": 4
+    }
+  },
+  "mailbox_profile": {
+    "method": "POST",
+    "target": "/mcp",
+    "headers": {
+      "Host": "mailbox.example.com",
+      "Content-Type": "application/json",
+      "Accept": "application/json, text/event-stream",
+      "MCP-Protocol-Version": "2026-07-28",
+      "Mcp-Method": "tools/call",
+      "Mcp-Name": "mailbox_profile"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "method": "tools/call",
+      "params": {
+        "name": "mailbox_profile",
+        "arguments": {},
+        "_meta": {
+          "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+          "io.modelcontextprotocol/clientInfo": {
+            "name": "fixture",
+            "version": "1"
+          },
+          "io.modelcontextprotocol/clientCapabilities": {}
+        }
+      },
+      "id": 5
+    }
+  },
+  "mailbox_submit": {
+    "method": "POST",
+    "target": "/mcp",
+    "headers": {
+      "Host": "mailbox.example.com",
+      "Content-Type": "application/json",
+      "Accept": "application/json, text/event-stream",
+      "MCP-Protocol-Version": "2026-07-28",
+      "Mcp-Method": "tools/call",
+      "Mcp-Name": "mailbox_submit"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "method": "tools/call",
+      "params": {
+        "name": "mailbox_submit",
+        "arguments": {
+          "envelope": "{\n  \"schema_version\": 1,\n  \"job_id\": \"11111111-2222-4333-8444-000000000001\",\n  \"created_at\": \"2026-12-21T09:00:00Z\",\n  \"expires_at\": \"2026-12-22T09:00:00Z\",\n  \"template_id\": \"note\",\n  \"blocks\": [\n    {\n      \"type\": \"paragraph\",\n      \"text\": \"Café\\n练习 📚\"\n    }\n  ],\n  \"border\": \"none\",\n  \"agent_id\": \"demo\",\n  \"sender_hint\": \"Demo\",\n  \"content_hash\": \"90df6edf9e1017c8ea19ba7635819691c37ea05bce4b6134957813ebd4475f69\"\n}\n"
+        },
+        "_meta": {
+          "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+          "io.modelcontextprotocol/clientInfo": {
+            "name": "fixture",
+            "version": "1"
+          },
+          "io.modelcontextprotocol/clientCapabilities": {}
+        }
+      },
+      "id": 6
+    }
+  },
+  "mailbox_status": {
+    "method": "POST",
+    "target": "/mcp",
+    "headers": {
+      "Host": "mailbox.example.com",
+      "Content-Type": "application/json",
+      "Accept": "application/json, text/event-stream",
+      "MCP-Protocol-Version": "2026-07-28",
+      "Mcp-Method": "tools/call",
+      "Mcp-Name": "mailbox_status"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "method": "tools/call",
+      "params": {
+        "name": "mailbox_status",
+        "arguments": {
+          "job_id": "11111111-2222-4333-8444-000000000001"
+        },
+        "_meta": {
+          "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+          "io.modelcontextprotocol/clientInfo": {
+            "name": "fixture",
+            "version": "1"
+          },
+          "io.modelcontextprotocol/clientCapabilities": {}
+        }
+      },
+      "id": 7
+    }
+  },
+  "mailbox_preview": {
+    "method": "POST",
+    "target": "/mcp",
+    "headers": {
+      "Host": "mailbox.example.com",
+      "Content-Type": "application/json",
+      "Accept": "application/json, text/event-stream",
+      "MCP-Protocol-Version": "2026-07-28",
+      "Mcp-Method": "tools/call",
+      "Mcp-Name": "mailbox_preview"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "method": "tools/call",
+      "params": {
+        "name": "mailbox_preview",
+        "arguments": {
+          "job_id": "11111111-2222-4333-8444-000000000001",
+          "snapshot_hash": "a09e1d6d55c5a26f69576ee288b04848e7366fb4b27fc6930635b6bc05479688"
+        },
+        "_meta": {
+          "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+          "io.modelcontextprotocol/clientInfo": {
+            "name": "fixture",
+            "version": "1"
+          },
+          "io.modelcontextprotocol/clientCapabilities": {}
+        }
+      },
+      "id": 8
+    }
+  }
+}

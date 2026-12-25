@@ -1,0 +1,754 @@
+[
+ {
+  "name": "github.com/BurntSushi/toml",
+  "version": "v1.2.0",
+  "replacement": "",
+  "licenses": {
+   "COPYING": [
+    "MIT-family",
+    "d21cb1c60785d6d3a84a7059323ccafc45c645b1bbda281c76a62d66ad2d7dc3"
+   ]
+  }
+ },
+ {
+  "name": "github.com/beorn7/perks",
+  "version": "v1.0.1",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "0db7c9ebb3717e526f34f87dd1ee8bc77d36846e29cb0cec9246f7138fbe962b"
+   ]
+  }
+ },
+ {
+  "name": "github.com/cespare/xxhash/v2",
+  "version": "v2.3.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE.txt": [
+    "MIT-family",
+    "f566a9f97bacdaf00d9f21dd991e81dc11201c4e016c86b470799429a1c9a79c"
+   ]
+  }
+ },
+ {
+  "name": "github.com/cloudflare/backoff",
+  "version": "v0.0.0-20240920015135-e46b80a3a7d0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "875d1bd2549af3bfa95e4bf08e69bb1421bb2ed6412a0082968548476d34f0c8"
+   ]
+  }
+ },
+ {
+  "name": "github.com/cloudflare/cloudflared",
+  "version": "2026.12.2",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+   ]
+  }
+ },
+ {
+  "name": "github.com/coreos/go-oidc/v3",
+  "version": "v3.17.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14"
+   ]
+  }
+ },
+ {
+  "name": "github.com/coreos/go-systemd/v22",
+  "version": "v22.5.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+   ]
+  }
+ },
+ {
+  "name": "github.com/cpuguy83/go-md2man/v2",
+  "version": "v2.0.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE.md": [
+    "MIT-family",
+    "a55959c4e3e8917bfa857359bb641115336276a6cc97408fd8197e079fb18470"
+   ]
+  }
+ },
+ {
+  "name": "github.com/facebookgo/grace",
+  "version": "v0.0.0-20180706040059-75cf19382434",
+  "replacement": "",
+  "licenses": {
+   "license": [
+    "MIT-family",
+    "f657f99d3fb9647db92628e96007aabb46e5f04f33e49999075aab8e250ca7ce"
+   ]
+  }
+ },
+ {
+  "name": "github.com/fsnotify/fsnotify",
+  "version": "v1.4.9",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "daf1770cc70fdaca5fdd6ee52f9a8a68a9ba2041380714e1fb5ab3e349feb566"
+   ]
+  }
+ },
+ {
+  "name": "github.com/getsentry/sentry-go",
+  "version": "v0.43.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "2827c6e8f8f8bab4a1bf311afb5b0947cedcb1a1ec79e0be9f0b4140da7528c4"
+   ]
+  }
+ },
+ {
+  "name": "github.com/go-chi/chi/v5",
+  "version": "v5.5.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "a2d51b7515acfaff2f7a88688650f2fc4fd99561383e72bba2305e3db59a1647"
+   ]
+  }
+ },
+ {
+  "name": "github.com/go-chi/cors",
+  "version": "v1.2.1",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "df53da8b4f70a2d6e360b9c86ba7b9cc284654c126686656cbe9029809fca25f"
+   ]
+  }
+ },
+ {
+  "name": "github.com/go-jose/go-jose/v4",
+  "version": "v4.1.6",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+   ]
+  }
+ },
+ {
+  "name": "github.com/go-logr/logr",
+  "version": "v1.4.4",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+   ]
+  }
+ },
+ {
+  "name": "github.com/go-logr/stdr",
+  "version": "v1.2.2",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   ]
+  }
+ },
+ {
+  "name": "github.com/gobwas/httphead",
+  "version": "v0.1.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "7d168561ad5212bf5b3023d55cba37c9594eb011ba74445d99f82055be662589"
+   ]
+  }
+ },
+ {
+  "name": "github.com/gobwas/ws",
+  "version": "v1.5.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "db823214b3ef18274418accda3812faac38a1545b8bd589aeb613a849b949c7a"
+   ]
+  }
+ },
+ {
+  "name": "github.com/google/gopacket",
+  "version": "v1.1.19",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "8025b28cd71e0a486b173d4a29a05478c003d197a907f99b61a05e181e90b92d"
+   ]
+  }
+ },
+ {
+  "name": "github.com/google/uuid",
+  "version": "v1.6.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "0a8d61ed3cbfd5312326e8126c31ce9c627a283adc99131b56896d29ada04b2d"
+   ]
+  }
+ },
+ {
+  "name": "github.com/gorilla/websocket",
+  "version": "v1.5.4-0.20250319132907-e064f32e3674",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "2be1b548b0387ca8948e1bb9434e709126904d15f622cc2d0d8e7f186e4d122d"
+   ]
+  }
+ },
+ {
+  "name": "github.com/grpc-ecosystem/grpc-gateway/v2",
+  "version": "v2.29.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "a15b1d1b168954c92ff7fb1620382418f7c72f4f4d251ee791d1098ad68ab0c4"
+   ]
+  }
+ },
+ {
+  "name": "github.com/json-iterator/go",
+  "version": "v1.1.12",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "3247931083f058b00760a3c32a9ca0962c05e4d562ad2ffcc1753451fa8d4486"
+   ]
+  }
+ },
+ {
+  "name": "github.com/klauspost/compress",
+  "version": "v1.20.3",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "0d9e582ee4bff57bf1189c9e514e6da7ce277f9cd3bc2d488b22fbb39a6d87cf"
+   ]
+  }
+ },
+ {
+  "name": "github.com/mattn/go-colorable",
+  "version": "v0.1.13",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "88a2379b3ca34bf5c57127aff9dcb802bbb60ece0805cdbda65b3bd115f971d9"
+   ]
+  }
+ },
+ {
+  "name": "github.com/mattn/go-isatty",
+  "version": "v0.0.20",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "08eab1118c80885fa1fa6a6dd7303f65a379fcb3733e063d20d1bbc2c76e6fa1"
+   ]
+  }
+ },
+ {
+  "name": "github.com/mitchellh/go-homedir",
+  "version": "v1.1.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "22adc4abdece712a737573672f082fd61ac2b21df878efb87ffcff4354a07f26"
+   ]
+  }
+ },
+ {
+  "name": "github.com/modern-go/concurrent",
+  "version": "v0.0.0-20180306012644-bacd9c7ef1dd",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   ]
+  }
+ },
+ {
+  "name": "github.com/modern-go/reflect2",
+  "version": "v1.0.2",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   ]
+  }
+ },
+ {
+  "name": "github.com/munnerz/goautoneg",
+  "version": "v0.0.0-20191010083416-a7dc8b61c822",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "aa1376b9bc5dea6f30cdefde40c176a254f247d2814d0a9929395138631b2ae0"
+   ]
+  }
+ },
+ {
+  "name": "github.com/pkg/errors",
+  "version": "v0.9.1",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "8d427fd87bc9579ea368fde3d49f9ca22eac857f91a9dec7e3004bdfab7dee86"
+   ]
+  }
+ },
+ {
+  "name": "github.com/prometheus/client_golang",
+  "version": "v1.22.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   ]
+  }
+ },
+ {
+  "name": "github.com/prometheus/client_model",
+  "version": "v0.6.2",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   ]
+  }
+ },
+ {
+  "name": "github.com/prometheus/common",
+  "version": "v0.64.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   ]
+  }
+ },
+ {
+  "name": "github.com/prometheus/procfs",
+  "version": "v0.15.1",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   ]
+  }
+ },
+ {
+  "name": "github.com/quic-go/quic-go",
+  "version": "v0.66.0",
+  "replacement": "github.com/cloudflare/quic-go@v0.0.0-20261201204347-3d60640f24e2",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "77d0b7b53e8abb84cf4dd3f9945a7fdf27044240d2e8023966a721a9a46fe96e"
+   ]
+  }
+ },
+ {
+  "name": "github.com/rs/zerolog",
+  "version": "v1.20.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "1b8f6b05dd66f6eec835515706886cb01bf00358cb9312301ed6ad23d6b2d008"
+   ]
+  }
+ },
+ {
+  "name": "github.com/russross/blackfriday/v2",
+  "version": "v2.1.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE.txt": [
+    "BSD-family",
+    "75e1ca97a84a9da6051dee0114333388216f2c4a5a028296b882ff3d57274735"
+   ]
+  }
+ },
+ {
+  "name": "github.com/shirou/gopsutil/v4",
+  "version": "v4.26.3",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "ad1e64b82c04fb2ee6bfe521bff01266971ffaa70500024d4ac767c6033aafb9"
+   ]
+  }
+ },
+ {
+  "name": "github.com/tklauser/go-sysconf",
+  "version": "v0.3.16",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "fdaaa923d83d44f8b2ed1185600c5aa8c10673f11fba9feb78bd2816786fd6be"
+   ]
+  }
+ },
+ {
+  "name": "github.com/tklauser/numcpus",
+  "version": "v0.11.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+   ]
+  }
+ },
+ {
+  "name": "github.com/urfave/cli/v2",
+  "version": "v2.3.0",
+  "replacement": "github.com/ipostelnik/cli/v2@v2.3.1-0.20210324024421-b6ea8234fe3d",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "da277af11b85227490377fbcac6afccc68be560c4fff36ac05ca62de55345fd7"
+   ]
+  }
+ },
+ {
+  "name": "go.opentelemetry.io/auto/sdk",
+  "version": "v1.2.1",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   ]
+  }
+ },
+ {
+  "name": "go.opentelemetry.io/contrib/propagators",
+  "version": "v0.22.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   ]
+  }
+ },
+ {
+  "name": "go.opentelemetry.io/otel/exporters/otlp/otlptrace",
+  "version": "v1.47.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+   ]
+  }
+ },
+ {
+  "name": "go.opentelemetry.io/otel/log",
+  "version": "v1.47.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+   ]
+  }
+ },
+ {
+  "name": "go.opentelemetry.io/otel/metric",
+  "version": "v1.47.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+   ]
+  }
+ },
+ {
+  "name": "go.opentelemetry.io/otel/sdk",
+  "version": "v1.47.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+   ]
+  }
+ },
+ {
+  "name": "go.opentelemetry.io/otel/trace",
+  "version": "v1.47.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+   ]
+  }
+ },
+ {
+  "name": "go.opentelemetry.io/otel",
+  "version": "v1.47.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+   ]
+  }
+ },
+ {
+  "name": "go.opentelemetry.io/proto/otlp",
+  "version": "v1.11.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   ]
+  }
+ },
+ {
+  "name": "go.uber.org/automaxprocs",
+  "version": "v1.6.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "5d7e88625cbc52ce4a5da7902d7afb09255635b5a60de640e202b1af943b9a19"
+   ]
+  }
+ },
+ {
+  "name": "golang.org/x/crypto",
+  "version": "v0.60.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+   ]
+  }
+ },
+ {
+  "name": "golang.org/x/net",
+  "version": "v0.64.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+   ]
+  }
+ },
+ {
+  "name": "golang.org/x/oauth2",
+  "version": "v0.36.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+   ]
+  }
+ },
+ {
+  "name": "golang.org/x/sync",
+  "version": "v0.25.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+   ]
+  }
+ },
+ {
+  "name": "golang.org/x/sys",
+  "version": "v0.50.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+   ]
+  }
+ },
+ {
+  "name": "golang.org/x/term",
+  "version": "v0.48.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+   ]
+  }
+ },
+ {
+  "name": "golang.org/x/text",
+  "version": "v0.44.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+   ]
+  }
+ },
+ {
+  "name": "google.golang.org/genproto/googleapis/api",
+  "version": "v0.0.0-20260720211330-0afa2a65878a",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+   ]
+  }
+ },
+ {
+  "name": "google.golang.org/genproto/googleapis/rpc",
+  "version": "v0.0.0-20260720211330-0afa2a65878a",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+   ]
+  }
+ },
+ {
+  "name": "google.golang.org/grpc",
+  "version": "v1.83.2",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+   ]
+  }
+ },
+ {
+  "name": "google.golang.org/protobuf",
+  "version": "v1.36.12",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "BSD-family",
+    "4835612df0098ca95f8e7d9e3bffcb02358d435dbb38057c844c99d7f725eb20"
+   ]
+  }
+ },
+ {
+  "name": "gopkg.in/natefinch/lumberjack.v2",
+  "version": "v2.0.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "9622cbfd055d92991dcf523a256840424cc6356eab93beb4a93a973dec046492"
+   ]
+  }
+ },
+ {
+  "name": "gopkg.in/yaml.v2",
+  "version": "v2.4.0",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+   ],
+   "LICENSE.libyaml": [
+    "MIT-family",
+    "a94710b55e03b5285f77d048c5ba61bb9d6ee04a06c0eb90e68821e11b0c707a"
+   ]
+  }
+ },
+ {
+  "name": "gopkg.in/yaml.v3",
+  "version": "v3.0.1",
+  "replacement": "gopkg.in/yaml.v3@v3.0.1",
+  "licenses": {
+   "LICENSE": [
+    "Apache-2.0",
+    "d18f6323b71b0b768bb5e9616e36da390fbd39369a81807cca352de4e4e6aa0b"
+   ]
+  }
+ },
+ {
+  "name": "nhooyr.io/websocket",
+  "version": "v1.8.7",
+  "replacement": "",
+  "licenses": {
+   "LICENSE.txt": [
+    "MIT-family",
+    "6a109ec722fcd966fd52b3cb9311745433b042dfe6f2823b9c1c7f15389cb78a"
+   ]
+  }
+ },
+ {
+  "name": "zombiezen.com/go/capnproto2",
+  "version": "v2.18.0+incompatible",
+  "replacement": "",
+  "licenses": {
+   "LICENSE": [
+    "MIT-family",
+    "f5f5124c151039ac196596a42b07c880b93bdeeb2dd1d523036b32d0c15cfd8c"
+   ]
+  }
+ }
+]

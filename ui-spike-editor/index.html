@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-src 'none'; worker-src 'none'; font-src 'none'; connect-src 'self'; form-action 'none'; base-uri 'none'"
+    />
+    <title>Agent Mailbox</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="vendor/dist/index.min.js" defer></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <main id="mb">
+      <header class="header">
+        <div>
+          <div class="brand">Agent Mailbox</div>
+          <div class="sub">校样确认后再打印</div>
+        </div>
+        <div class="tag">自托管</div>
+      </header>
+      <div class="demo-banner">草稿与电子成品保存在本机 · 出纸需手动确认</div>
+      <div class="content">
+        <section class="page" id="connect" aria-label="连接">
+          <h3>连接与收件</h3>
+          <div class="panel endpoint">
+            <div class="flex">
+              <div class="ico"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg></div>
+              <div class="grow"><div class="name">本机接口</div>
+                <span id="localState" class="status offline" aria-live="polite">等待本机状态</span>
+              </div>
+              <button class="primary" disabled id="localControl">启动</button>
+            </div>
+            <div class="divider"></div>
+            <div class="flex"><span class="muted">仅限本机 · 需凭据</span>
+              <button id="localPort" disabled class="btn">端口 —</button></div>
+            <div class="routes"><span>MCP</span><code id="mcpAddress">—</code>
+              <span>REST</span><code id="restAddress">—</code></div>
+            <div class="local-actions">
+              <button id="localAccounts" class="btn" disabled>账户与凭据</button>
+              <button id="localCopy" class="btn" disabled>复制 MCP 配置</button>
+            </div>
+            <div class="muted mt9" id="requestTime">最近请求 · —</div>
+            <div role="status" id="localError"></div>
+          </div>
+          <div class="panel">
+            <div class="flex">
+              <div class="ico"><svg viewBox="0 0 24 24"><path d="M6 18a4 4 0 0 1-1-8 7 7 0 0 1 13-1 5 5 0 0 1 0 10H6"/></svg></div>
+              <div class="grow"><div class="name">Cloudflare Tunnel</div>
+                <span id="tunnelState" class="status offline">等待本机状态</span></div>
+              <button class="btn" disabled id="tunnelSwitch">配置</button>
+            </div>
+            <div class="divider"></div>
+            <div class="flex edge-meta"><strong id="edgeMode">—</strong><span id="oauthState" class="muted">OAuth · —</span></div>
+            <div id="tunnelDetail" class="muted mt9" role="status"></div>
+            <div id="oauthDiagnostic" hidden class="muted mt9" role="status"></div>
+            <div id="remoteURL" hidden></div>
+            <div class="local-actions cloud-actions">
+              <button class="btn" disabled id="cloudToggle">启动</button>
+              <button class="btn" hidden id="cloudRetry">重连</button>
+              <button class="btn" hidden id="cloudCopy">复制 OAuth 地址</button>
+              <button class="btn" disabled id="oauthAdmin">授权与会话</button>
+            </div>
+            <div id="bearerPanel" hidden>
+              <div class="divider"></div>
+              <div class="flex"><strong class="grow" id="bearerState" role="status">公网 Bearer · 已关闭</strong>
+                <button class="btn" id="bearerToggle" disabled>开启</button></div>
+              <div id="bearerURL" style="font:12px/1.6 monospace;overflow-wrap:anywhere;background:#fcf4ef;padding:8px 10px;border-radius:9px;margin-top:9px" hidden></div>
+              <div class="muted mt9">仅 Named · 需手机确认出纸。停止或重建隧道后自动关闭，凭据保留。</div>
+              <div class="local-actions cloud-actions">
+                <button class="btn" id="bearerCopy" disabled>复制公网 MCP 地址</button>
+                <button class="btn" id="bearerAccounts" disabled>账户与公网凭据</button>
+              </div>
+            </div>
+            <div class="muted mt9" id="edgeTime">最近连接 · —</div>
+          </div>
+          <div class="panel">
+            <div class="flex"><div class="name">受控直达</div><strong id="directState" class="muted">等待本机状态</strong></div>
+            <div class="muted mt9">仅限在线新来信。打印机离线期间收到的任务不会在重连后自动补打。</div>
+            <div class="two mt9"><button class="btn" id="directAdmin" disabled>账户与限额</button>
+              <button class="btn" id="directStop" disabled>紧急停止直达</button></div>
+          </div>
+          <div class="panel">
+            <div class="flex">
+              <div class="ico">
+                <svg viewBox="0 0 24 24">
+                  <path d="M7 8V3h10v5M6 17H4V9h16v8h-2M7 14h10v7H7zM16 11h1" />
+                </svg>
+              </div>
+              <div class="grow">
+                <div class="name">Paperang C2</div>
+                <div class="muted">本地蓝牙打印机</div>
+              </div>
+              <button class="btn" disabled id="printerSwitch">连接</button>
+            </div>
+            <div class="divider"></div>
+            <div class="flex">
+              <span class="muted">蓝牙 · 独立连接</span
+              ><span id="printerState" class="status">等待本机状态</span>
+            </div>
+          </div>
+          <div class="muted" id="reason"></div><div class="flex mt15">
+            <div>
+              <div class="name">待处理纸条</div>
+              <div class="muted" id="pendingHint">暂无等待中的任务</div>
+            </div>
+            <button class="btn" data-go="history">查看收藏 ›</button>
+          </div>
+          <div id="inbox"></div>
+          <a id="diagnostics" href="/diagnostics" class="btn" hidden>硬件诊断 · Paperang C2（真实蓝牙）</a>
+        </section>
+        <section class="page" id="edit" hidden aria-label="编辑">
+          <div class="flex title">
+            <h3>写一张小纸条</h3>
+            <span id="charCount" class="muted"></span>
+          </div>
+          <div id="templates" class="chips">
+            <button class="chip" data-template="note">便笺</button
+            ><button class="chip" data-template="letter">信件</button
+            ><button class="chip" data-template="poem">诗歌</button
+            ><button class="chip" data-template="card">卡片</button>
+          </div>
+          <div class="flex tools">
+            <button id="undo" disabled>↶ 撤销</button
+            ><button id="redo" disabled>↷ 重做</button>
+            <button
+              id="styleToggle"
+              aria-controls="styles"
+              aria-expanded="false"
+            >
+              Aa 排版
+            </button>
+            <button id="materials" class="btn" aria-haspopup="dialog">＋ 素材</button>
+            <input
+              type="file"
+              id="file"
+              hidden
+              accept="image/png,image/jpeg,image/webp"
+            />
+          </div>
+          <dialog id="drawer" aria-labelledby="drawerTitle">
+            <div class="flex">
+              <h3 id="drawerTitle">素材</h3>
+              <button class="dismiss" aria-label="关闭素材">×</button>
+            </div>
+            <div role="tablist" aria-label="素材类别">
+              <button role="tab" data-panel="stickers" id="stickerTab" aria-controls="stickers">表情包</button>
+              <button role="tab" data-panel="photos" id="photoTab" aria-controls="photos">我的图片</button>
+              <button role="tab" data-panel="borders" id="borderTab" aria-controls="borders">边框</button>
+            </div>
+            <section role="tabpanel" id="stickers" aria-labelledby="stickerTab">
+              <div id="categories" class="chips"></div>
+              <div class="thumbs" id="stickerGrid"></div>
+            </section>
+            <section role="tabpanel" id="photos" aria-labelledby="photoTab" hidden>
+              <button id="import" class="primary">从本机选择图片</button>
+              <p class="muted">静态 PNG、JPEG、WebP · 单张最多 8 MiB、1600 万像素，每份最多 3 张。</p>
+              <div class="muted" id="photoHint"></div>
+              <div class="thumbs" id="photoGrid"></div>
+            </section>
+            <section role="tabpanel" id="borders" aria-labelledby="borderTab" hidden>
+              <button id="noBorder" class="btn" aria-pressed="true">✓ 无边框</button>
+              <div class="two" id="borderGrid"></div>
+            </section>
+          </dialog>
+          <div id="styles" class="panel" hidden>
+            <label>纸张密度<select id="paperDensity">
+              <option value="large">舒展 · 22 点</option><option value="standard">标准 · 18 点</option>
+              <option value="dense">省纸 · 14 点</option><option value="micro">极省纸 · 13 点，先校样</option>
+              <option value="" disabled>自定义</option>
+            </select></label>
+            <div class="two">
+              <label>纸面字体<select id="fontChoice"></select></label>
+              <label>字号 <output id="sizeLabel"></output>
+                <input id="size" type="range" min="13" max="28" step="1" value="18" /></label>
+            </div>
+            <button id="longLetter" class="btn">紧凑长信 · 正文 18 点</button>
+            <div class="font-card">
+              <strong id="font"></strong> · <span id="fontSource"></span>
+              <div id="fontSample">字体预览 · Agent Mailbox 123</div>
+              <div class="flex"><a href="/font" id="fontPick" class="btn">导入 TTF / OTF</a>
+                <button id="fontDelete" class="btn" disabled>删除导入字体</button></div>
+              <div id="fontInfo" role="status"></div>
+            </div>
+            <details class="type-samples">
+              <summary>长信字号试纸 · 三档对照</summary>
+              <p>同一封信，选一档先看校样。正文长度按 1248 点 C2 估算。不会替换当前草稿。</p>
+              <div class="flex"><button class="btn" data-sample="A">A · 22 点</button>
+                <button class="btn" data-sample="B">B · 18 点</button>
+                <button class="btn" data-sample="C">C · 16 点</button></div>
+            </details>
+            <button id="preset" class="btn">标题预设 · A LETTER FOR YOU</button>
+            <button id="cite" class="btn"></button>
+          </div>
+          <div class="roll" tabindex="0" aria-label="连续纸面，上下滚动">
+            <div id="sheet">
+              <article id="paper" lang="zh-CN" spellcheck="false">
+                <canvas width="384" height="0" id="decoration"></canvas><textarea data-slot="title" rows="1" placeholder="点击编辑标题" aria-label="标题，可选"></textarea>
+                <textarea data-slot="recipient" rows="1" placeholder="点击编辑收信人" aria-label="收信人，可选"></textarea>
+                <div id="above"></div>
+                <textarea data-slot="body" id="bodytext" rows="1" placeholder="点击编辑正文" aria-label="纸条正文"></textarea>
+                <div id="below"></div>
+                <textarea data-slot="sender" rows="1" placeholder="点击编辑寄信人" aria-label="寄信人，可选"></textarea>
+              </article>
+            </div>
+          </div>
+          <div class="flex meta muted">
+            <button type="button" id="densityProof" aria-expanded="false" aria-controls="densityCanvas">查看排版 · 1248 点</button><strong id="length"></strong>
+          </div>
+          <div class="density-readout"><strong id="density"></strong><div id="saving"></div></div>
+          <div id="densityCanvas" hidden aria-label="实时黑白排版校样"></div>
+          <div id="emptyBody" class="muted">正文为空，可保存草稿，不能确认打印。</div>
+          <div id="warning" role="status"></div>
+          <div id="imageTools" hidden class="panel">
+            <div class="flex">
+              <select id="imageList" aria-label="当前图片"></select
+              ><button id="delete" class="btn nowrap">删除图片</button>
+            </div>
+            <div class="two mt9">
+              <label
+                >纸面位置<select id="slot">
+                  <option value="above_body">正文上方</option>
+                  <option value="below_body">正文下方</option>
+                </select></label
+              >
+              <label
+                >热敏效果<select id="mode">
+                  <option value="gray">灰度</option>
+                  <option value="threshold">黑白阈值</option>
+                  <option value="dither">有序抖动</option>
+                </select></label
+              >
+              <label
+                >缩放 <output id="widthLabel"></output
+                ><input type="range" id="width" min="10" max="90"
+              /></label>
+              <label
+                >横移<input type="range" id="position" min="0" max="100"
+              /></label>
+            </div>
+            <label id="cutLabel"
+              >黑白阈值 <output id="cutValue"></output
+              ><input type="range" id="cut" min="1" max="254"
+            /></label>
+            <div class="muted" id="imageHelp">横拖图片可移位，纵滑可滚动纸面。</div>
+          </div>
+          <div class="two save">
+            <button class="btn" id="restore" disabled>恢复上次草稿</button
+            ><button class="primary" id="draft" disabled>保存草稿</button>
+          </div>
+          <div class="two mt9"><button class="btn" id="export">导出电子版</button><button class="primary" id="proof">预览与打印</button></div>
+          <div id="message" role="status" class="muted"></div>
+          <div class="muted foot">
+            最近编辑自动保存在本机。打印前会保存白底 PNG 原件。
+          </div>
+        </section>
+        <section class="page" id="accounts" hidden aria-label="助手账户">
+          <div class="flex">
+            <h3>助手账户</h3>
+            <span class="muted" id="accountCount">等待本机状态</span>
+          </div>
+          <div class="muted">每一位助手都有自己的投递钥匙。</div>
+          <button class="primary" id="manage">素材与打印样式</button>
+          <p class="muted">本机管理 · 表情版本与四种模板默认值</p>
+          <label>编辑器署名来源<select id="activeAccount" disabled></select></label>
+          <div class="panel"><div id="accountList"></div>
+            <button class="primary" id="accountAdmin" disabled>创建账户或管理凭据</button>
+            <p class="muted">在本机创建、停用账户或撤销凭据。凭据仅在创建时可复制。</p>
+          </div>
+        </section>
+        <section class="page" id="history" hidden aria-label="打印历史">
+          <div class="flex">
+            <h3>纸条收藏册</h3>
+            <span class="muted">本机电子成品</span>
+          </div>
+          <div class="muted" id="historyMessage"></div><div id="historyList"></div>
+          <button class="btn" id="more" hidden>查看更多</button>
+          <p class="notice">已确认的成品会一直保留。重新打印需再次确认。</p>
+        </section>
+      </div>
+      <dialog id="admin">
+        <div class="flex"><h3>素材与打印样式</h3><button class="close btn">关闭</button></div>
+        <div class="two"><select id="adminTab"><option value="slots">表情槽位</option><option value="style">模板默认值</option></select>
+          <select id="slotSelect"></select><select hidden id="templateSelect"><option value="letter">信件</option><option value="note">便笺</option><option value="poem">诗歌</option><option value="card">卡片</option></select></div>
+        <section id="sample">
+          <div id="sizes" class="muted"></div><div class="muted" id="references"></div>
+          <div class="two mt9"><button id="replace" class="btn">替换本机图片</button><button id="resetBuiltIn" class="btn">恢复内置原图</button></div>
+          <div hidden id="processing">
+            <label>裁切比例<input id="crop" type="range" min="10" max="100" value="100"></label>
+            <div class="two"><label>左右<input type="range" id="cropX"></label><label>上下<input type="range" id="cropY"></label></div>
+            <label>黑白阈值<input type="range" id="threshold" min="1" max="254" value="128"></label>
+          </div>
+        </section>
+        <form id="adminForm"></form><p class="muted" id="adminMessage"></p>
+        <button class="primary" id="saveAdmin">保存本机设置</button>
+      </dialog>
+      <dialog id="viewer">
+        <div class="flex"><h3 id="viewTitle"></h3><button class="close btn">关闭</button></div>
+        <div id="picture"></div><p class="muted" id="info"></p>
+        <div class="two" id="actions"></div><p id="viewError" role="status"></p>
+      </dialog>
+      <nav class="tabs" aria-label="页面导航">
+        <button class="nav active" data-page="connect" aria-current="page">
+          <span class="navicon"
+            ><svg viewBox="0 0 24 24">
+              <path
+                d="M8 16l-2 2a4 4 0 0 1-6-6l5-5a4 4 0 0 1 6 0"
+                transform="translate(2 0)"
+              />
+              <path
+                d="m16 8 2-2a4 4 0 0 1 6 6l-5 5a4 4 0 0 1-6 0"
+                transform="translate(-2 0)"
+              />
+              <path d="m8 16 8-8" /></svg></span
+          >连接
+        </button>
+        <button class="nav" data-page="edit">
+          <span class="navicon"
+            ><svg viewBox="0 0 24 24">
+              <path d="M12 5H4v16h16v-8M9 15l1-4L19 2l3 3-9 9z" /></svg></span
+          >编辑
+        </button>
+        <button class="nav" data-page="accounts">
+          <span class="navicon"
+            ><svg viewBox="0 0 24 24">
+              <rect x="4" y="6" width="16" height="14" rx="4" />
+              <path d="M12 6V2M1 12h3m16 0h3M8 15h8" />
+              <circle cx="8.5" cy="11" r="1" />
+              <circle cx="15.5" cy="11" r="1" /></svg></span
+          >助手账户
+        </button>
+        <button class="nav" data-page="history">
+          <span class="navicon"
+            ><svg viewBox="0 0 24 24">
+              <rect x="5" y="3" width="15" height="18" rx="2" />
+              <path
+                d="M9 3v18M12 8h5m-5 4h5m-5 4h3M3 7h4m-4 5h4m-4 5h4"
+              /></svg></span
+          >打印历史
+        </button>
+      </nav>
+    </main>
+  </body>
+</html>

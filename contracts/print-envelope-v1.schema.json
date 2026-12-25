@@ -1,0 +1,278 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mailbox Print Envelope v1",
+  "$comment": "Validate normalized data. Byte limits, aggregate counts, integer syntax, time ordering, split consistency and computed hashes also require Envelope.parse.",
+  "$defs": {
+    "uuid": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$",
+      "maxLength": 36
+    },
+    "token": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,64}$"
+    },
+    "time": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "block": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "enum": [
+                "heading",
+                "salutation",
+                "paragraph",
+                "closing",
+                "signature",
+                "date"
+              ]
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8703
+            },
+            "text_size": {
+              "enum": [
+                "compact",
+                "standard",
+                "large",
+                "display"
+              ]
+            }
+          },
+          "required": [
+            "type",
+            "text"
+          ],
+          "additionalProperties": false,
+          "if": {
+            "properties": {
+              "type": {
+                "const": "heading"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "text_size": {
+                "enum": [
+                  "compact",
+                  "standard",
+                  "large"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "verse"
+            },
+            "lines": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 512,
+              "items": {
+                "type": "string",
+                "maxLength": 8192,
+                "pattern": "^[^\\r\\n]*$"
+              }
+            },
+            "text_size": {
+              "enum": [
+                "compact",
+                "standard",
+                "large"
+              ]
+            }
+          },
+          "required": [
+            "type",
+            "lines"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "sticker"
+            },
+            "asset_id": {
+              "$ref": "#/$defs/token"
+            },
+            "size": {
+              "enum": [
+                "S",
+                "M",
+                "L",
+                "hero"
+              ]
+            },
+            "slot": {
+              "enum": [
+                "title_side",
+                "above_body",
+                "below_body",
+                "footer_left",
+                "footer_right",
+                "center"
+              ]
+            }
+          },
+          "required": [
+            "type",
+            "asset_id",
+            "size",
+            "slot"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "enum": [
+                "divider",
+                "spacer"
+              ]
+            }
+          },
+          "required": [
+            "type"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  },
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "job_id": {
+      "$ref": "#/$defs/uuid"
+    },
+    "created_at": {
+      "$ref": "#/$defs/time"
+    },
+    "expires_at": {
+      "$ref": "#/$defs/time"
+    },
+    "template_id": {
+      "enum": [
+        "note",
+        "letter",
+        "poem",
+        "card"
+      ]
+    },
+    "blocks": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 256,
+      "items": {
+        "$ref": "#/$defs/block"
+      }
+    },
+    "border": {
+      "enum": [
+        "none",
+        "fine",
+        "tile",
+        "mailbox_border_vintage_full_v1",
+        "mailbox_border_vintage_corners_v1",
+        "mailbox_border_fresh_full_v1",
+        "mailbox_border_fresh_corners_v1",
+        "mailbox_border_flourish_top_bottom_v1",
+        "mailbox_border_ribbon_top_bottom_v1"
+      ]
+    },
+    "content_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "maxLength": 64
+    },
+    "agent_id": {
+      "$ref": "#/$defs/token"
+    },
+    "source": {
+      "const": "manual"
+    },
+    "sender_hint": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^[^\\r\\n]*$"
+    },
+    "signature": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,512}$"
+    },
+    "parent_job_id": {
+      "$ref": "#/$defs/uuid"
+    },
+    "split": {
+      "type": "object",
+      "properties": {
+        "index": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 256
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 256
+        }
+      },
+      "required": [
+        "index",
+        "count"
+      ],
+      "additionalProperties": false
+    },
+    "reprint_of": {
+      "$ref": "#/$defs/uuid"
+    }
+  },
+  "required": [
+    "schema_version",
+    "job_id",
+    "created_at",
+    "expires_at",
+    "template_id",
+    "blocks",
+    "border",
+    "content_hash"
+  ],
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "required": [
+        "agent_id"
+      ]
+    },
+    {
+      "required": [
+        "source"
+      ]
+    }
+  ],
+  "dependentRequired": {
+    "parent_job_id": [
+      "split"
+    ],
+    "split": [
+      "parent_job_id"
+    ]
+  }
+}

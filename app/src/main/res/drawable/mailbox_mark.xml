@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The editor's mailbox and tilted envelope, centered for adaptive masks. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="144" android:viewportHeight="144">
+    <group android:translateX="31" android:translateY="32">
+        <path android:fillColor="#476C73" android:pathData="M38,57v20h9V57z" />
+        <path android:fillColor="#518189" android:pathData="M25,15H57a20,20 0,0 1,20 20v25H5V35a20,20 0,0 1,20 -20z" />
+        <path android:fillColor="#79A8AB" android:pathData="M48,15h9a20,20 0,0 1,20 20v25H48z" />
+        <path android:fillColor="#385C61" android:pathData="M5,35a20,20 0,0 1,40 0v25H5z" />
+        <group android:rotation="-8" android:pivotX="24" android:pivotY="41">
+            <path android:fillColor="#FFFBEF" android:pathData="M12,28h25q3,0 3,3v20q0,3 -3,3H12q-3,0 -3,-3V31q0,-3 3,-3z" />
+            <path android:strokeColor="#D4BDAF" android:strokeWidth="1.5" android:pathData="M9,30L25,43L40,30" />
+        </group>
+        <path android:fillColor="#B87586" android:pathData="M53,30V3h20v12H58v15z" />
+    </group>
+</vector>
