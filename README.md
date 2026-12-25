@@ -12,7 +12,9 @@
 
 ## 安装
 
-当前版本为 **1.0.0-rc.1**，正在试用，尚未发布 GitHub Release。已经拿到测试包的用户，直接在手机上打开 `Agent-Mailbox-1.0.0-rc.1.apk` 即可。文件名以 `.sha256` 结尾的是校验文件，不用安装。想自己编译可以看[从源码构建](#从源码构建)。
+**[下载 Android 安装包 · 1.0.0-rc.1](https://github.com/Lilylilai/AgentMailbox/releases/download/v1.0.0-rc.1/Agent-Mailbox-1.0.0-rc.1.apk)**　[发布说明与验收记录](https://github.com/Lilylilai/AgentMailbox/releases/tag/v1.0.0-rc.1)　[SHA-256 校验文件](https://github.com/Lilylilai/AgentMailbox/releases/download/v1.0.0-rc.1/Agent-Mailbox-1.0.0-rc.1.apk.sha256)
+
+这是首个预发布版。手机上只需下载并打开 `Agent-Mailbox-1.0.0-rc.1.apk`。如果你想核对下载内容，可将文件的 SHA-256 与发布页上的校验值比对。想自己编译可以看[从源码构建](#从源码构建)。
 
 - **先试电子版。** 打开「编辑」，写一张纸条，加一枚贴纸，选好边框后查看黑白校样。没有打印机也能保存图片，第一次试用无需配置隧道。
 - **要打印时再连接。** 先在 Android 系统中配对 Paperang C2，再回到「连接」页选择设备。首次试投建议关闭直达，先打短条。蓝牙连接需要附近设备权限，开启收件服务时请允许常驻通知。
