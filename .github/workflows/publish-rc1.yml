@@ -1,0 +1,126 @@
+name: Publish verified Android release candidate
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-rc1.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'Lilylilai/AgentMailbox' && github.event.repository.id == 1511665899 && github.event.before == '5076d9a2bc186917059930ad4ba13652b49e06c5'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Assemble and verify the pre-signed Android package
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > parts.txt <<'BLOBS'
+          4b05a086a49c2469b59ab8e8803c84123b162bb5
+          b81a85583e38f97f11d42ee46cbac23f70931b58
+          b5f77aa492a4b06f40d8981f775a2b4c1eaa60ef
+          1521275044e5d1ecd7f90827a5305a167d7ec920
+          6219f7abb14681856650271d5b7c69144bc6eb62
+          5a88e44ed789ff9583f8cee6fadba81d1bcf39fd
+          65f9f13d4a4df2f492f8d336156d136988b40cc6
+          393845fc0144f0c6e60729a382b62f0c8ac61ee6
+          d1af7ef99da5f201bb0eeda263c832729d70193f
+          c09d6976d5da54180882083cefdb2a4f8586737d
+          895eb660adcf59fba91d81a3e75ba58086707688
+          f7077643a38ffddc054669b32f67e56d0a868db4
+          2754a739719926e045719d92260462665f21ad45
+          baaaaeff9a9bc3034c3aad9468a4c480dbbc11a5
+          d432b24d704f8febf26c6eb9c9f5b89668a5336b
+          4ebe3f050d5e2d83301e79358d6914b4b1ee504b
+          f26e0249b31cac8fb10cb2f56612d66671f3a0b6
+          f6c3005da620001722477acc0c92fa9ee5d7481a
+          dc64552e22295a62cff597a1556db09f1d453aee
+          1f019465aae93ecfd4dc847befd520404fb4d91a
+          53a0c865d68520ed7ea3c686d00e08f5c5de60b1
+          f9cddb770bee216fb1336d89b27919a1b44e4325
+          be6fd7968c85e3b3ab0e5ddebf1f66307c1c17b6
+          028d8bb9844ba10a430f9b9031a7d48c814de297
+          c5f78d59ffa3741a809cbe38d230bd4e88d8d7ca
+          18e59001fcb4335b2216ec58d1ea0b2d99fc4830
+          31bd84a07133df121ccb5dba3c3efbbe3122ab16
+          e4d2467dc054a080391c829e0e9b724047dce2f1
+          db9e3cebb9887265c03a2d253cb8089c54311a4e
+          5f41c99c2965b9a9aa608ffd8c6eacab410e16e7
+          1f6996996577b1af49bcd653e2cbbb950c4dfd02
+          ad47d56b91e938501ba87eb4a64d8c422b4a6795
+          30561b20555b5c972c81d305637f891b93d406b6
+          11db3e82dc92e0f309e363884cdc560752f33774
+          878ff8ef6dae802af100c77af545b0fb8875f392
+          27830277323a5283f74a8272c2fbdb2fd58bd721
+          f5d20c6742e5806bd935b633abdea86fdc4529e7
+          58ecaccf87e4b77507dc2857a6487a6c9c1b3825
+          f9a8de51c0bf1a59134bc0626b8f806a3a7b6b2a
+          e1b18438eed6abeb4b6ff4de919380b5bde28cbe
+          7ff1b394f1b2b78cfc721e46f72df0b4ec70e48e
+          1ad9f9457e599f5c26c0953ef84d55967bfd25a9
+          28d015a7a1d9906f2bf502e73d5209864b373dc6
+          BLOBS
+          while read -r oid; do
+            gh api "repos/$GITHUB_REPOSITORY/git/blobs/$oid" -H 'Accept: application/vnd.github.raw+json' > part
+            test "$(git hash-object part)" = "$oid"
+            cat part >> 'Agent-Mailbox-1.0.0-rc.1.apk'
+          done < parts.txt
+          printf '%s  %s\n' '7ddf0427d74e0f43ac34e3c694403e4940b44c2860dc153bc35e05f2c1d8b6dc' 'Agent-Mailbox-1.0.0-rc.1.apk' > 'Agent-Mailbox-1.0.0-rc.1.apk.sha256'
+          sha256sum -c 'Agent-Mailbox-1.0.0-rc.1.apk.sha256'
+      - name: Tag the reviewed source commit and publish both files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: Lilylilai/AgentMailbox
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > notes.md <<'RELEASE_NOTES'
+          让 AI 助手给你递一张能打印出来的纸条。
+
+          [**下载 Android 安装包**](https://github.com/Lilylilai/AgentMailbox/releases/download/v1.0.0-rc.1/Agent-Mailbox-1.0.0-rc.1.apk) · [SHA-256 校验文件](https://github.com/Lilylilai/AgentMailbox/releases/download/v1.0.0-rc.1/Agent-Mailbox-1.0.0-rc.1.apk.sha256) · [使用说明](https://github.com/Lilylilai/AgentMailbox#先投一张纸条)
+
+          这是第一个预发布版。手机安装只需要 `Agent-Mailbox-1.0.0-rc.1.apk`。安装包面向 arm64-v8a，最低 Android 8.0，编辑器需要 Android System WebView 100 或更高版本。
+
+          ### 第一次用，先试一张电子纸条
+
+          打开「编辑」写几行字，选一款边框，加一张贴纸，看看黑白校样。没有打印机也可以保存成图片。要让助手投递时，在「连接」页创建账户，选择本机 Bearer、ChatGPT OAuth 或公网 URL + Bearer。首次试投请保持直达关闭，查看校样后再决定是否打印。
+
+          ### 验收记录
+
+          | 项目 | 结果 |
+          | --- | --- |
+          | 构建与签名 | 通过。由公开源码提交 `5076d9a2bc186917059930ad4ba13652b49e06c5` 干净构建，包名 `org.agentmailbox.app`，版本号 1。APK v2 和 v3 签名及对齐检查通过。 |
+          | 工具与投递 | 通过隔离测试。Python MCP 客户端通过 Streamable HTTP 发现 9 个工具。同号重试只留一条任务，测试账户关闭直达，模拟审批后可读两种校样。 |
+          | 素材与排版 | 通过。16 张贴纸，6 款边框。由签名 APK 提取渲染资源，核对 12 张排版和设备校样。 |
+          | 权限与连接 | 通过隔离测试。本机 Bearer、OAuth、公网 Bearer、撤销、权限不足和跨账户访问均已检查。 |
+          | 真机与公网 | 待实测。未完成 Android 安装及同机共存验证。真实 Cloudflare 隧道和 ChatGPT 授权待复测。公开 APK 的 C2 出纸待实测。 |
+
+          隔离测试使用同一提交编译的 JVM 核心、临时账户和本地 HTTPS 环境，未向打印机发送数据。设备接收与人工确认看到纸条分开记录。
+
+          **APK SHA-256**
+
+          ```text
+          7ddf0427d74e0f43ac34e3c694403e4940b44c2860dc153bc35e05f2c1d8b6dc
+          ```
+
+          **签名证书 SHA-256**
+
+          ```text
+          23786266fb6a1d8f170da6af22ce036303477088742dd3132661fecb3a51ea73
+          ```
+
+          原创代码采用 Apache-2.0。原版贴纸和边框采用 CC BY-NC 4.0，商业使用需另行授权或替换。第三方声明见 [NOTICE](https://github.com/Lilylilai/AgentMailbox/blob/v1.0.0-rc.1/NOTICE)。
+          RELEASE_NOTES
+          test "$(gh api "repos/$GH_REPO/branches/main" --jq .commit.sha)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GH_REPO/git/commits/5076d9a2bc186917059930ad4ba13652b49e06c5" --jq .tree.sha)" = 'd9c612430d53bb8092ffd021934732902b964e04'
+          if ! gh api "repos/$GH_REPO/git/ref/tags/v1.0.0-rc.1" --silent 2>/dev/null; then
+            gh api "repos/$GH_REPO/git/refs" --method POST -f ref='refs/tags/v1.0.0-rc.1' -f sha='5076d9a2bc186917059930ad4ba13652b49e06c5' --silent
+          fi
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v1.0.0-rc.1" --jq .object.sha)" = '5076d9a2bc186917059930ad4ba13652b49e06c5'
+          gh release create 'v1.0.0-rc.1' 'Agent-Mailbox-1.0.0-rc.1.apk' 'Agent-Mailbox-1.0.0-rc.1.apk.sha256' --verify-tag --prerelease --title 'Agent Mailbox 1.0.0-rc.1' --notes-file notes.md
+          mkdir verified
+          gh release download 'v1.0.0-rc.1' --dir verified --pattern 'Agent-Mailbox-1.0.0-rc.1.apk*'
+          cmp 'Agent-Mailbox-1.0.0-rc.1.apk' 'verified/Agent-Mailbox-1.0.0-rc.1.apk'
+          cmp 'Agent-Mailbox-1.0.0-rc.1.apk.sha256' 'verified/Agent-Mailbox-1.0.0-rc.1.apk.sha256'
